@@ -699,3 +699,55 @@ font-weight:600;
     margin-top:15px;
     width:100%;
 }
+#noEvents h3{
+
+font-weight:700;
+
+color:#1E293B;
+
+}
+
+#noEvents p{
+
+font-size:18px;
+
+}
+/* ===============================
+   WISHLIST
+================================ */
+
+.wishlist-btn{
+
+width:45px;
+
+height:45px;
+
+border:none;
+
+border-radius:50%;
+
+background:#F1F5F9;
+
+transition:.3s;
+
+font-size:22px;
+
+}
+
+.wishlist-btn:hover{
+
+background:#2563EB;
+
+color:#fff;
+
+transform:scale(1.1);
+
+}
+
+.wishlist-btn.active{
+
+background:#EF4444;
+
+color:#fff;
+
+}

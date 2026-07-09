@@ -77,11 +77,23 @@ function displayEvents(eventList){
 
 if(!eventsContainer) return;
 
+const noEvents=document.getElementById("noEvents");
+
 eventsContainer.innerHTML="";
+
+if(eventList.length===0){
+
+noEvents.classList.remove("d-none");
+
+return;
+
+}
+
+noEvents.classList.add("d-none");
 
 eventList.forEach(event=>{
 
-eventsContainer.innerHTML+=`
+eventsContainer.innerHTML += `
 
 <div class="col-lg-4 col-md-6">
 
@@ -99,13 +111,25 @@ eventsContainer.innerHTML+=`
 
 <p>⭐ ${event.rating}</p>
 
+<div class="d-flex justify-content-between align-items-center mt-3">
+
 <div class="event-price">
 
 ₹${event.price}
 
 </div>
 
-<button class="btn btn-primary details-btn">
+<button
+class="wishlist-btn"
+onclick="toggleWishlist(this)">
+
+<i class="bi bi-heart"></i>
+
+</button>
+
+</div>
+
+<button class="btn btn-primary details-btn mt-3">
 
 View Details
 
@@ -130,11 +154,7 @@ displayEvents(events);
 // Search
 // =====================
 
-const searchBtn=document.getElementById("searchBtn");
-
-if(searchBtn){
-
-searchBtn.addEventListener("click",()=>{
+function filterEvents(){
 
 const searchText=document
 .getElementById("searchInput")
@@ -147,11 +167,13 @@ const category=document
 
 const filteredEvents=events.filter(event=>{
 
-const matchTitle=
-event.title.toLowerCase().includes(searchText);
+const matchTitle=event.title
+.toLowerCase()
+.includes(searchText);
 
 const matchCategory=
-category==="All" || event.category===category;
+category==="All" ||
+event.category===category;
 
 return matchTitle && matchCategory;
 
@@ -159,6 +181,38 @@ return matchTitle && matchCategory;
 
 displayEvents(filteredEvents);
 
-});
+}
+
+document
+.getElementById("searchInput")
+.addEventListener("keyup",filterEvents);
+
+document
+.getElementById("categoryFilter")
+.addEventListener("change",filterEvents);
+
+document
+.getElementById("searchBtn")
+.addEventListener("click",filterEvents);
+
+function toggleWishlist(button){
+
+button.classList.toggle("active");
+
+const icon=button.querySelector("i");
+
+if(button.classList.contains("active")){
+
+icon.classList.remove("bi-heart");
+
+icon.classList.add("bi-heart-fill");
+
+}else{
+
+icon.classList.remove("bi-heart-fill");
+
+icon.classList.add("bi-heart");
+
+}
 
 }
