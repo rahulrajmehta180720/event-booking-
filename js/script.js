@@ -56,11 +56,13 @@ image:"images/cultural.jpg"
 
 ];
 
-const eventContainer=document.getElementById("eventContainer");
+const homeContainer = document.getElementById("eventContainer");
+
+if(homeContainer){
 
 events.forEach(event=>{
 
-eventContainer.innerHTML+=`
+homeContainer.innerHTML += `
 
 <div class="col-lg-4 col-md-6">
 
@@ -95,6 +97,57 @@ Book Now
 `;
 
 });
+
+}
+
+const eventsContainer = document.getElementById("eventsContainer");
+
+if(eventsContainer){
+
+events.forEach(event=>{
+
+eventsContainer.innerHTML += `
+
+<div class="col-lg-4 col-md-6">
+
+<div class="event-item">
+
+<img src="../${event.image}">
+
+<div class="event-content">
+
+<h4>${event.title}</h4>
+
+<p>📍 ${event.city}</p>
+
+<p>📅 ${event.date}</p>
+
+<p>⭐ ${event.rating}</p>
+
+<div class="event-price">
+
+₹${event.price}
+
+</div>
+
+<button class="btn btn-primary details-btn">
+
+View Details
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
 function togglePassword(){
 
 const password=document.getElementById("password");
