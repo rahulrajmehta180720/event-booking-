@@ -430,3 +430,150 @@ body{
     color:#94A3B8;
     font-size:15px;
 }
+/* ===============================
+   LOGIN PAGE
+================================ */
+
+.login-page{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(rgba(15,23,42,.75),rgba(15,23,42,.75)),
+    url("../images/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+    min-height:100vh;
+
+}
+
+.login-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px 0;
+}
+
+.login-card{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:20px;
+    padding:40px;
+    color:#fff;
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+}
+
+.login-card h2{
+    text-align:center;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.login-card p{
+    text-align:center;
+    color:#E2E8F0;
+    margin-bottom:30px;
+}
+
+.login-card label{
+    color:#fff;
+    font-weight:500;
+    margin-bottom:8px;
+}
+
+.login-card .form-control{
+    height:50px;
+    border-radius:10px;
+    border:none;
+}
+
+.login-card .btn-outline-secondary{
+    border:none;
+}
+
+.login-card .btn-primary{
+    height:50px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:600;
+}
+
+.login-card a{
+    color:#93C5FD;
+    text-decoration:none;
+}
+
+.login-card a:hover{
+    text-decoration:underline;
+}
+.login-logo{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    color:#ffffff;
+
+}
+
+.login-logo i{
+
+    color:#2563EB;
+
+    margin-right:10px;
+
+}
+.eye-btn{
+
+    background:#ffffff;
+
+    border:none;
+
+    border-radius:0 10px 10px 0;
+
+    width:60px;
+
+}
+
+.eye-btn:hover{
+
+    background:#2563EB;
+
+    color:#ffffff;
+
+}
+.login-card .btn-primary{
+
+    transition:.3s;
+
+}
+
+.login-card .btn-primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(37,99,235,.4);
+
+}
+.login-card .form-control{
+
+    transition:.3s;
+
+}
+
+.login-card .form-control:focus{
+
+    box-shadow:0 0 10px rgba(37,99,235,.5);
+
+    border:2px solid #2563EB;
+
+}
