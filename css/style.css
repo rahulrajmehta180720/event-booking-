@@ -265,3 +265,42 @@ body{
     width:100%;
     margin-top:15px;
 }
+/* ===============================
+   WHY CHOOSE US
+================================ */
+
+.why-choose-us{
+    background:#ffffff;
+    padding:80px 0;
+}
+
+.feature-card{
+    background:#fff;
+    padding:35px 25px;
+    border-radius:15px;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    height:100%;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.feature-card i{
+    font-size:50px;
+    color:#2563EB;
+    margin-bottom:20px;
+}
+
+.feature-card h4{
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.feature-card p{
+    color:#64748B;
+    font-size:15px;
+    line-height:1.6;
+}
