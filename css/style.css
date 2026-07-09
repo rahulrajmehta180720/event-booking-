@@ -620,3 +620,30 @@ max-width:700px;
 margin:auto;
 
 }
+/* ===============================
+   EVENT SEARCH
+================================ */
+
+.event-search{
+
+background:#F8FAFC;
+
+}
+
+.search-input{
+
+height:55px;
+
+border-radius:12px;
+
+}
+
+.search-btn{
+
+height:55px;
+
+border-radius:12px;
+
+font-weight:600;
+
+}
