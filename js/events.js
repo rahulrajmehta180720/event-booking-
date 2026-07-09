@@ -1,7 +1,12 @@
+// =====================
+// Event Data
+// =====================
+
 const events = [
 
 {
 title:"Music Concert",
+category:"Music",
 city:"Patna",
 date:"25 July 2026",
 price:499,
@@ -11,6 +16,7 @@ image:"images/music.jpeg"
 
 {
 title:"Tech Workshop",
+category:"Workshop",
 city:"Delhi",
 date:"30 July 2026",
 price:299,
@@ -20,6 +26,7 @@ image:"images/workshop.jpg"
 
 {
 title:"Wedding Expo",
+category:"Wedding",
 city:"Jaipur",
 date:"5 August 2026",
 price:999,
@@ -29,6 +36,7 @@ image:"images/wedding.jpg"
 
 {
 title:"Sports Championship",
+category:"Sports",
 city:"Mumbai",
 date:"10 August 2026",
 price:699,
@@ -38,6 +46,7 @@ image:"images/sports.jpg"
 
 {
 title:"Business Seminar",
+category:"Business",
 city:"Bangalore",
 date:"15 August 2026",
 price:399,
@@ -47,6 +56,7 @@ image:"images/business.jpg"
 
 {
 title:"Cultural Festival",
+category:"Cultural",
 city:"Kolkata",
 date:"20 August 2026",
 price:599,
@@ -56,63 +66,28 @@ image:"images/cultural.jpg"
 
 ];
 
-const homeContainer = document.getElementById("eventContainer");
 
-if(homeContainer){
+// =====================
+// Events Page
+// =====================
 
-events.forEach(event=>{
+const eventsContainer=document.getElementById("eventsContainer");
 
-homeContainer.innerHTML += `
+function displayEvents(eventList){
 
-<div class="col-lg-4 col-md-6">
+if(!eventsContainer) return;
 
-<div class="card event-card">
+eventsContainer.innerHTML="";
 
-<img src="${event.image}" class="card-img-top">
+eventList.forEach(event=>{
 
-<div class="event-body">
-
-<h4 class="event-title">${event.title}</h4>
-
-<p class="event-info">📍 ${event.city}</p>
-
-<p class="event-info">📅 ${event.date}</p>
-
-<p class="event-info">⭐ ${event.rating}</p>
-
-<div class="price">₹${event.price}</div>
-
-<button class="btn btn-primary book-btn">
-
-Book Now
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-`;
-
-});
-
-}
-
-const eventsContainer = document.getElementById("eventsContainer");
-
-if(eventsContainer){
-
-events.forEach(event=>{
-
-eventsContainer.innerHTML += `
+eventsContainer.innerHTML+=`
 
 <div class="col-lg-4 col-md-6">
 
 <div class="event-item">
 
-<img src="../${event.image}">
+<img src="../${event.image}" alt="${event.title}">
 
 <div class="event-content">
 
@@ -143,6 +118,46 @@ View Details
 </div>
 
 `;
+
+});
+
+}
+
+displayEvents(events);
+
+
+// =====================
+// Search
+// =====================
+
+const searchBtn=document.getElementById("searchBtn");
+
+if(searchBtn){
+
+searchBtn.addEventListener("click",()=>{
+
+const searchText=document
+.getElementById("searchInput")
+.value
+.toLowerCase();
+
+const category=document
+.getElementById("categoryFilter")
+.value;
+
+const filteredEvents=events.filter(event=>{
+
+const matchTitle=
+event.title.toLowerCase().includes(searchText);
+
+const matchCategory=
+category==="All" || event.category===category;
+
+return matchTitle && matchCategory;
+
+});
+
+displayEvents(filteredEvents);
 
 });
 
