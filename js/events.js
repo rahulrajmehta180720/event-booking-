@@ -129,11 +129,11 @@ onclick="toggleWishlist(this)">
 
 </div>
 
-<button class="btn btn-primary details-btn mt-3">
+<a href="event-details.html" class="btn btn-primary details-btn">
 
 View Details
 
-</button>
+</a>
 
 </div>
 
