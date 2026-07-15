@@ -802,3 +802,52 @@ line-height:1.8;
 color:#64748B;
 
 }
+/* ===============================
+   BOOKING PAGE
+================================ */
+
+.booking-section{
+
+background:#F8FAFC;
+
+min-height:100vh;
+
+}
+
+.booking-card{
+
+background:#fff;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+
+}
+
+.booking-card .form-control{
+
+    height:50px;
+
+    border-radius:10px;
+    
+}
+
+.booking-card button{
+
+border-radius:10px;
+
+}
+
+#ticketCount{
+
+font-size:22px;
+
+min-width:30px;
+
+display:inline-block;
+
+text-align:center;
+
+}
