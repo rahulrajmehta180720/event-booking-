@@ -831,7 +831,7 @@ box-shadow:0 10px 30px rgba(0,0,0,.1);
     height:50px;
 
     border-radius:10px;
-    
+
 }
 
 .booking-card button{
@@ -849,5 +849,77 @@ min-width:30px;
 display:inline-block;
 
 text-align:center;
+
+}
+
+/* ===============================
+   BOOKING SUCCESS
+================================ */
+
+.success-section{
+
+background:#F8FAFC;
+
+min-height:100vh;
+
+display:flex;
+
+align-items:center;
+
+padding:60px 0;
+
+}
+
+.success-card{
+
+background:#fff;
+
+padding:45px;
+
+border-radius:20px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.1);
+
+}
+
+.success-icon{
+
+font-size:90px;
+
+color:#22C55E;
+
+margin-bottom:20px;
+
+}
+
+.success-card h2{
+
+font-weight:700;
+
+margin-bottom:10px;
+
+}
+
+.success-card p{
+
+color:#64748B;
+
+margin-bottom:25px;
+
+}
+
+.booking-info{
+
+text-align:left;
+
+font-size:18px;
+
+}
+
+.success-card .btn{
+
+border-radius:12px;
+
+font-weight:600;
 
 }

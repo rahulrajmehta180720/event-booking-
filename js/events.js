@@ -5,6 +5,7 @@
 const events = [
 
 {
+id:0,
 title:"Music Concert",
 category:"Music",
 city:"Patna",
@@ -15,6 +16,7 @@ image:"images/music.jpeg"
 },
 
 {
+id:1,
 title:"Tech Workshop",
 category:"Workshop",
 city:"Delhi",
@@ -25,6 +27,7 @@ image:"images/workshop.jpg"
 },
 
 {
+id:2,
 title:"Wedding Expo",
 category:"Wedding",
 city:"Jaipur",
@@ -35,6 +38,7 @@ image:"images/wedding.jpg"
 },
 
 {
+id:3,
 title:"Sports Championship",
 category:"Sports",
 city:"Mumbai",
@@ -45,6 +49,7 @@ image:"images/sports.jpg"
 },
 
 {
+id:4,
 title:"Business Seminar",
 category:"Business",
 city:"Bangalore",
@@ -55,6 +60,7 @@ image:"images/business.jpg"
 },
 
 {
+id:5,
 title:"Cultural Festival",
 category:"Cultural",
 city:"Kolkata",
@@ -91,9 +97,9 @@ return;
 
 noEvents.classList.add("d-none");
 
-eventList.forEach(event=>{
+eventList.forEach((event,index)=>{
 
-eventsContainer.innerHTML += `
+    eventsContainer.innerHTML += `
 
 <div class="col-lg-4 col-md-6">
 
@@ -129,7 +135,8 @@ onclick="toggleWishlist(this)">
 
 </div>
 
-<a href="event-details.html" class="btn btn-primary details-btn">
+<a href="event-details.html?id=${event.id}"
+class="btn btn-primary details-btn mt-3">
 
 View Details
 

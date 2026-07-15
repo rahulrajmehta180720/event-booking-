@@ -104,8 +104,7 @@ Contact
 
 <div class="col-lg-7">
 
-<img src="../images/music.jpeg"
-class="img-fluid rounded shadow">
+<img id="eventImage" class="img-fluid rounded shadow">
 
 </div>
 
@@ -113,11 +112,7 @@ class="img-fluid rounded shadow">
 
 <div class="col-lg-5">
 
-<h2 class="fw-bold">
-
-Music Concert 2026
-
-</h2>
+<h2 id="eventTitle" class="fw-bold"></h2>
 
 <p class="text-warning">
 
@@ -129,7 +124,7 @@ Music Concert 2026
 
 <i class="bi bi-geo-alt-fill text-danger"></i>
 
-Patna, Bihar
+<span id="eventCity"></span>
 
 </p>
 
@@ -137,7 +132,7 @@ Patna, Bihar
 
 <i class="bi bi-calendar-event-fill text-primary"></i>
 
-25 July 2026
+<span id="eventDate"></span>
 
 </p>
 
@@ -155,11 +150,12 @@ Patna, Bihar
 
 </h3>
 
-<button class="btn btn-primary btn-lg w-100 mt-3">
+<a href="event-details.html?id=${events.indexOf(event)}"
+class="btn btn-primary details-btn mt-3">
 
-Book Now
+View Details
 
-</button>
+</a>
 
 </div>
 
@@ -192,6 +188,7 @@ Experience an unforgettable night with India's top musicians. Enjoy live perform
 </section>
 
 <!-- Bootstrap JS -->
+ <script src="../js/event-details.js"></script>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
 
